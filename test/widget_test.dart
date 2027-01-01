@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:ovope/main.dart';
+import 'package:ovope/ovope.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
